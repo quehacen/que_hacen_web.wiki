@@ -27,9 +27,13 @@ npm -v
 debería dar un resultado parecido a esto:
 ``` 
 v.0.11.13
+1.4.28
 ```
+son las versiones que tenemos instaladas, no tienen por que ser las mismas que se muestran aquí.
 
 ## Instalación y puesta en marcha de MongoDB
+
+Página oficial de MongoDB [http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/)
 
 Instalación:
 ```
@@ -64,7 +68,7 @@ En este punto ya tenemos descargados las aplicaciones de quehacen (web y api) e 
 
 ## Puesta en marcha de las aplicaciones
 
-Instalamos pm2 para manejar las instancias de las apliaciones que vamos a lanzar.
+Instalamos [pm2](https://github.com/Unitech/pm2) para manejar las instancias de las apliaciones que vamos a lanzar.
 
 ```
 npm install -g pm2
@@ -83,7 +87,7 @@ pm2 list
 ```
 El resultado sería una lista con el nombre del proceso y el estado del proceso, entre otros, en el listado deberían aparecer dos procesos (la api y la web)
 
-y una ultima comprobación:
+y una última comprobación:
 ```
 curl localhost:3001
 curl localhost:3002
