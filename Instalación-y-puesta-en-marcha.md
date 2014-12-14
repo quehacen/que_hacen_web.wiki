@@ -85,8 +85,8 @@ El resultado sería una lista con el nombre del proceso y el estado del proceso,
 
 y una ultima comprobación:
 ```
-curl lcoalhost:3001
-curl lcoalhost:3002
+curl localhost:3001
+curl localhost:3002
 ```
 obtendremos una respuesta en HTML en el primer caso y "api.quehacenlosdiputados.net" en el segundo caso
 
