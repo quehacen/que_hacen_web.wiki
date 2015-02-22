@@ -88,13 +88,13 @@ after installation , start mongodb on service
 
 Git clone the repository
 
-`git clone git://github.com/quehacen/que_hacen_api.git`
+`git clone git://github.com/quehacen/que_hacen_web.git`
 
 ` cd que_hacen_api/`
 
 or download ZIP
 
-`https://github.com/quehacen/que_hacen_api/archive/master.zip`
+`https://github.com/quehacen/que_hacen_web/archive/master.zip`
 
 
 Install all this application packages
@@ -104,7 +104,7 @@ Install all this application packages
 
 start this application as backend services 
 
-`nohup node index.js &`
+`nohup node app.js &`
 
 or
 
@@ -113,5 +113,5 @@ read the documentation about Forever NPM (https://www.npmjs.com/package/forever)
 
 `npm install forever -g`
 
-`forever start index.js`
+`forever start app.js`
 
